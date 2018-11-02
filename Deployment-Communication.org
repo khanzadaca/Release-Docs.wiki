@@ -1,0 +1,32 @@
+DXC Release 18.4 - MMS, User entered code and Refund processing fix			
+Overall Status:  GREEN			
+			
+* DXC code deployment  for release 18.4  completed 
+			
+** Next Update: Nov 12, 05:00 PM			
+
+*** Deployment          
+Activity	                        Status 	                               Start Time	        End Time
+1. BUI 2018-016 Refund Limit 			
+Back up modules		                                                     Oct 29 – 05:00 PM	   Oct 29 – 05:30 PM
+Code deployment for MMS Broker		                                     Oct 29 – 05:30 PM	   Oct 29 – 06:30 PM
+Deployment verfication		                                             Oct 29 – 06:30 PM     Oct 29 – 06:19 PM"	
+Oct 29 – 06:20 PM"
+2. BUI 2018- 023 User entered code  			
+Back up modules		Oct 29 – 05:00 PM	Oct 29 – 05:30 PM
+Code deployment for MMS Broker		Oct 29 – 05:30 PM	"Oct 29 – 06:30 PM
+Oct 29 – 06:19 PM"
+Deployment verfication		"Oct 29 – 06:30 PM
+Oct 29 – 06:19 PM"	"Oct 29 – 07:30 PM
+Oct 29 – 06:20 PM"
+3. MMS & broker extract ( for iApps compensation replacement )			
+Back up modules		Oct 29 – 05:00 PM	Oct 29 – 05:30 PM
+Code deployment for MMS Broker		Oct 29 – 05:30 PM	"Oct 29 – 06:30 PM
+Oct 29 – 06:19 PM"
+Deployment verfication		"Oct 29 – 06:30 PM
+Oct 29 – 06:19 PM"	"Oct 29 – 07:30 PM
+Oct 29 – 06:20 PM"
+FOV 		Oct 30 – 10:00 AM	Nov 12 – 05:00 PM
+			
+			
+1-866-862-7714/ 416-343-4290 | ID: 5224448			
