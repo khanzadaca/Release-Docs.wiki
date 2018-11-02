@@ -1,5 +1,6 @@
 Welcome to the Release-Docs wiki!
 **Release Management Policies**
+
 For more info: www.bu.edu/tech/service
 What is Release Management?
 Release Management is the process responsible for planning,
@@ -8,7 +9,7 @@ deploying Releases. Release Management ensures that IS&T
 delivers new and enhanced IT services required by the business,
 while protecting the integrity of existing services.
 Objectives
-• Increase the number of successful Releases, including reducing
+`• Increase the number of successful Releases, including reducing
 the number of Releases with unexpected outcomes.
 • Decrease the number of incidents caused by Releases.
 • Create a single documented process for managing all Releases.
@@ -55,5 +56,5 @@ management, or PRIME).
 implementation.
 • All implementation work on the Release should be completed by
 the Planned End Date/Time.
-• Validation that the Release has been completed successfully
+• Validation that the Release has been completed successfully`
 should be confirmed through post-release testing.
